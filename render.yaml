@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: squad-hub
+    runtime: node
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm run migrate && npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "24.22.3"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: squad-hub-db
+          property: connectionString
+      - key: BOT_TOKEN
+        sync: false
+databases:
+  - name: squad-hub-db
+    plan: free
+    ipAllowList: []
