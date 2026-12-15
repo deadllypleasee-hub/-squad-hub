@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#29241c"/><stop offset=".62" stop-color="#edaa39"/><stop offset="1" stop-color="#171619"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#fff4b1" fill="none" opacity=".14"/></pattern>
+<path id="pine" d="M0 0l-5 15 3-2-6 14 4-2-7 14 9-2v7h4v-7l9 2-7-14 4 2-6-14 3 2z"/>
+<g id="chute" fill="#171716" stroke="#171716" stroke-width="1.2"><path d="M0 20C3-7 48-7 52 20Q46 14 39 19Q33 14 26 19Q19 14 13 19Q7 14 0 20Z"/><path fill="none" d="M1 19L24 45 13 18M51 19L28 45 39 18M26 18V44"/><path d="M21 43h10v10H21z"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h360v240H0z"/>
+<circle cx="266" cy="111" r="73" fill="#ffda71"/>
+<circle cx="266" cy="111" r="81" stroke="#ffd368" fill="none" opacity=".5"/>
+<path fill="url(#grid)" d="M0 0h360v240H0z"/>
+<path fill="#99652a" d="M0 160l153-52 45 15 37-15 28 25 36-14 20 4 41-21v138H0z"/>
+<path fill="#513b22" d="M0 165l124-36 37 8 24-9 68 33 46-22 18 2 43-19v118H0z"/>
+<use href="#chute" transform="translate(222 45) rotate(-13 26 25) scale(1.13)"/>
+<use href="#chute" transform="translate(297 79) rotate(15) scale(.5)"/>
+<path fill="#252019" d="M0 110l55 8 86 31 16-2 64 23 72 26 67-22v66H0z"/>
+<g fill="#121314">
+<path d="M0 180l110-8 83 21 41-5 64-22 62-10v84H0z"/>
+<use href="#pine" transform="translate(340 90) scale(2.1)"/><use href="#pine" transform="translate(320 122) scale(1.25)"/><use href="#pine" x="302" y="133"/><use href="#pine" x="287" y="139"/><use href="#pine" x="212" y="149"/><use href="#pine" x="200" y="143"/><use href="#pine" x="357" y="111"/>
+<path d="M240 179l19-6 5 18-19 6z" stroke="#ffba38" stroke-width="2"/>
+<path d="M241 184l19-6m-15 0 5 18m4-21 5 17" stroke="#ffba38" stroke-width="2"/>
+</g></svg>
